@@ -1,19 +1,15 @@
 
 const button = document.querySelector('.btn');
-const body = document.querySelector('body');
-
 
 button.addEventListener('click', function() {
-    if (button.classList.contains('btn--dark')) {
-        button.classList.remove('btn--dark');
-        button.innerText = 'Light Mode';
-        body.style.backgroundColor = 'white';
+    const body = document.querySelector('body');
+    if (button.classList.contains('dark-theme')) {
+        button.classList.remove('dark-theme');
+        body.classList.remove('dark-theme');
     }
     else {
-        button.classList.add('btn--dark');
-        button.innerText = 'Dark Mode'
-        body.style.backgroundColor = 'black';
-
+        button.classList.add('dark-theme');
+        body.classList.add('dark-theme');
     }
-}      
-)
+})
+

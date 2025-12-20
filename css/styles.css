@@ -9,10 +9,9 @@ body {
     height: 90vh;
 }
 
-/* Button Dark Mode */
+/* Dark theme */
 
-.btn--dark {
+.dark-theme {
     background-color: black;
     color: white;
-    
 }
