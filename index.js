@@ -1,15 +1,6 @@
 
 const button = document.querySelector('.btn');
+const body = document.querySelector('body');
 
-button.addEventListener('click', function() {
-    const body = document.querySelector('body');
-    if (button.classList.contains('dark-theme')) {
-        button.classList.remove('dark-theme');
-        body.classList.remove('dark-theme');
-    }
-    else {
-        button.classList.add('dark-theme');
-        body.classList.add('dark-theme');
-    }
-})
+button.addEventListener('click', () => { body.classList.toggle('dark-theme');});
 
