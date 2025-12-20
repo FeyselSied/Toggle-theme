@@ -1,9 +1,19 @@
 
 const button = document.querySelector('.btn');
+const body = document.querySelector('body');
+
 
 button.addEventListener('click', function() {
-    document.querySelector('body').style.backgroundColor = 'black';
-    document.querySelector('.btn').style.backgroundColor = 'white';
-    document.querySelector('.btn').style.Color = 'black';
-    document.querySelector('.btn').innerText = 'In Dark Mode';
-})
+    if (button.classList.contains('btn--dark')) {
+        button.classList.remove('btn--dark');
+        button.innerText = 'Light Mode';
+        body.style.backgroundColor = 'white';
+    }
+    else {
+        button.classList.add('btn--dark');
+        button.innerText = 'Dark Mode'
+        body.style.backgroundColor = 'black';
+
+    }
+}      
+)

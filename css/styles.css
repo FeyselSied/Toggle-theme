@@ -8,3 +8,11 @@ body {
     align-items: center;
     height: 90vh;
 }
+
+/* Button Dark Mode */
+
+.btn--dark {
+    background-color: black;
+    color: white;
+    
+}
